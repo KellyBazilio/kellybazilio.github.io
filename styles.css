@@ -564,7 +564,15 @@ h2 em {
 .service-card__icon {
   margin: 2.8rem 0 1.2rem;
   color: var(--olive);
+  -webkit-text-fill-color: var(--olive);
+  border: 0;
+  background: transparent;
   font-size: 1.7rem;
+  font-family: "Segoe UI Symbol", "Apple Symbols", Georgia, serif;
+  font-variant-emoji: text;
+  line-height: 1;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .service-card h3 {
